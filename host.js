@@ -389,7 +389,7 @@ function makeConn(id, send, close) {
 let nextConnId = 1;
 
 // ---- the owner. These player ids (see the PLAYER ID page) get the owner menu; only their connections may send owner actions.
-const OWNER_PIDS = new Set(['123b9763e8c33880bcfe63f24e15f2cf']);
+const OWNER_PIDS = new Set(['9d7993178c2cc7a652530d7b6fa71d59']);
 const OWNER_ONLY = new Set(['eventStart', 'eventStop', 'massacreCut', 'mayhemHit', 'mods']);
 const isOwnerType = t => t.startsWith('owner') || OWNER_ONLY.has(t);
 const BANNED = new Set();     // player ids the owner banned from this room
